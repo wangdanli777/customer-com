@@ -385,6 +385,7 @@
       <button class="btn ghost hide-mobile" id="btnCsv">导出 Excel</button>
       <button class="btn ghost hide-mobile" id="btnIcs" title="导出到苹果日历，生日和跟进会按时间提醒">加入日历提醒</button>
       <button class="btn ghost hide-mobile" id="btnNotify" title="开启手机通知提醒">开启提醒</button>
+      <button class="btn ghost" id="btnUpdate" title="检查是否有新版本">⟳ 检查更新</button>
       <button class="btn ghost more-toggle" id="btnMore">更多</button>
       <button class="btn primary" id="btnAdd">＋ 添加客户</button>
       <input type="file" id="fileInput" accept="application/json" style="display:none">
@@ -2160,6 +2161,31 @@
     if(moreBtn) moreBtn.addEventListener("click", function(){
       document.querySelector(".top-actions").classList.toggle("more-open");
     });
+
+    // 检查更新：清掉缓存，重新拉取最新版
+    var updBtn = $("btnUpdate");
+    if(updBtn) updBtn.addEventListener("click", function(){
+      updBtn.textContent = "⟳ 检查中…";
+      var done = function(){
+        // 不管成功失败都清缓存再刷新（离线时刷新会由缓存兜底）
+        if(window.caches && caches.keys){
+          caches.keys().then(function(keys){
+            return Promise.all(keys.map(function(k){ return caches.delete(k); }));
+          }).then(function(){ location.reload(true); })
+            .catch(function(){ location.reload(); });
+        } else {
+          location.reload();
+        }
+      };
+      if("serviceWorker" in navigator){
+        navigator.serviceWorker.getRegistration().then(function(reg){
+          if(reg) return reg.update().then(done, done);
+          done();
+        }).catch(done);
+      } else {
+        done();
+      }
+    });
     var elNotify = $("btnNotify");
     if(elNotify) elNotify.addEventListener("click", requestNotify);
     $("btnImport").addEventListener("click", function(){ $("fileInput").click(); });
@@ -2271,6 +2297,25 @@
   // ---------- PWA / 通知 ----------
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch(function(){});
+
+    // 新的 Service Worker 接管后，自动刷新一次，保证看到的是最新版
+    var hadController = !!navigator.serviceWorker.controller;
+    var reloading = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function(){
+      if(!hadController){ hadController = true; return; }   // 首次安装不刷新
+      if(reloading) return;
+      reloading = true;
+      location.reload();
+    });
+
+    // 每次回到应用时，顺便查一下有没有新版本
+    document.addEventListener("visibilitychange", function(){
+      if(document.visibilityState === "visible"){
+        navigator.serviceWorker.getRegistration().then(function(reg){
+          if(reg) reg.update().catch(function(){});
+        }).catch(function(){});
+      }
+    });
   }
 
   function notifySupport(){
