@@ -1,5 +1,5 @@
 // Service Worker - 让应用可离线使用，并接收提醒通知
-const CACHE = "customer-crm-v4";
+const CACHE = "customer-crm-v5";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon.png"];
 
 self.addEventListener("install", (event) => {

@@ -149,6 +149,87 @@
   .review-item .rn{font-weight:600;color:#3b3160}
   .review-item .ro{color:#9487b4;font-size:12px;margin-left:auto;text-align:right}
 
+  /* ---------- 标签页 ---------- */
+  .tabbar{display:flex;gap:8px;margin:14px 0 4px}
+  .tab-btn{
+    flex:1; border:1px solid var(--line); background:#fff; color:var(--sub);
+    border-radius:14px; padding:9px 0; font-size:14px; font-family:inherit; font-weight:600;
+    cursor:pointer; transition:.15s;
+  }
+  .tab-btn.on{background:var(--accent); border-color:var(--accent); color:#fff; box-shadow:0 4px 12px rgba(138,106,224,.28)}
+
+  /* ---------- 个人助理 ---------- */
+  .wl-card{
+    background:linear-gradient(160deg,#f2ebfe 0%,#fbf8ff 60%,#fff 100%);
+    border:1px solid #e2d8f8; border-radius:20px; padding:14px 15px 12px;
+    margin-bottom:14px; box-shadow:0 4px 14px rgba(130,105,215,.08);
+  }
+  .wl-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .wl-title{font-size:15px;font-weight:700;color:#4b3f70}
+  .wl-sub{font-size:12px;color:#9487b4}
+  .wl-form{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+  .wl-form input, .wl-form select{
+    border:1px solid #ddd0f5; border-radius:11px; padding:8px 10px; font-size:13.5px;
+    font-family:inherit; color:var(--ink); background:#fff; outline:none; flex:1; min-width:120px;
+  }
+  .wl-form input:focus, .wl-form select:focus{border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+  .wl-inputrow{display:flex;gap:8px;align-items:stretch}
+  .wl-inputrow textarea{
+    flex:1; border:1px solid #ddd0f5; border-radius:14px; padding:10px 12px;
+    font-size:14.5px; font-family:inherit; color:var(--ink); resize:none; min-height:76px; outline:none; background:#fff;
+    line-height:1.5;
+  }
+  .wl-inputrow textarea:focus{border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+  .mic-btn{
+    flex:0 0 62px; border:none; border-radius:16px; background:linear-gradient(160deg,#b79cf5,#8a6ae0);
+    color:#fff; font-size:24px; cursor:pointer; box-shadow:0 6px 14px rgba(138,106,224,.35);
+    display:flex; align-items:center; justify-content:center; font-family:inherit;
+  }
+  .mic-btn.listening{
+    background:linear-gradient(160deg,#f06a8a,#d6436a);
+    animation:pulse 1.1s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(240,106,138,.55)}
+    70%{box-shadow:0 0 0 14px rgba(240,106,138,0)}
+    100%{box-shadow:0 0 0 0 rgba(240,106,138,0)}
+  }
+  .wl-actions{display:flex;align-items:center;gap:10px;margin-top:9px;flex-wrap:wrap}
+  .wl-auto{font-size:12.5px;color:#7d7496;display:flex;align-items:center;gap:5px;cursor:pointer}
+  .wl-hint{font-size:12px;color:#8a6ae0;flex:1;min-width:100px}
+
+  .wl-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+  .wl-stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:11px 13px;box-shadow:0 2px 4px rgba(120,100,190,.05),0 8px 18px rgba(120,100,190,.06)}
+  .wl-stat .n{font-size:20px;font-weight:700;color:#4b3f70;font-variant-numeric:tabular-nums}
+  .wl-stat .l{font-size:11.5px;color:#8b7fae;margin-top:2px}
+
+  .wl-toolbar{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+  .wl-toolbar .searchbox{flex:1;min-width:180px}
+  .wl-view{display:flex;gap:6px}
+  .wl-view .chip{padding:5px 11px;font-size:12.5px}
+
+  .wl-datehead{font-size:12.5px;color:#8b7fae;font-weight:600;margin:16px 0 8px;letter-spacing:.3px}
+  .wl-item{
+    background:#fff; border:1px solid var(--line); border-radius:16px; padding:12px 14px;
+    margin-bottom:9px; box-shadow:0 2px 4px rgba(120,100,190,.05),0 8px 18px rgba(120,100,190,.06);
+    cursor:pointer;
+  }
+  .wl-item-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:6px}
+  .wl-badge{font-size:11px;padding:2px 8px;border-radius:999px;background:#efe8fd;color:#6b52c8;font-weight:600;white-space:nowrap}
+  .wl-badge.c1{background:#e8eefb;color:#3a5f9e}
+  .wl-badge.c2{background:#e6f5ec;color:#2f7a52}
+  .wl-badge.c3{background:#fdf1dc;color:#b8741f}
+  .wl-badge.c4{background:#fdecee;color:#c2444c}
+  .wl-proj{font-size:13.5px;font-weight:700;color:#3b3160}
+  .wl-stage{font-size:11px;padding:2px 7px;border-radius:999px;border:1px solid #ddd0f5;color:#7b6aa8;white-space:nowrap}
+  .wl-item .wl-date{margin-left:auto;font-size:11.5px;color:#a79ec0}
+  .wl-text{font-size:14px;color:var(--ink);line-height:1.55;white-space:pre-wrap;word-break:break-word}
+  .wl-next{font-size:12.5px;color:#8a6ae0;margin-top:6px}
+  .wl-empty{text-align:center;padding:40px 18px;border:1px dashed #dcd2f2;border-radius:16px;background:#fbf9ff;color:var(--sub);font-size:13.5px}
+  .wl-grouphead{display:flex;align-items:center;gap:8px;margin:16px 0 8px}
+  .wl-groupname{font-size:14px;font-weight:700;color:#4b3f70}
+  .wl-groupcount{font-size:11.5px;color:#8b7fae}
+
   /* ---------- 今日页 ---------- */
   .today{
     background:linear-gradient(160deg,#f0e8fe 0%,#faf6ff 55%,#fff 100%);
@@ -310,6 +391,13 @@
     </div>
   </header>
 
+  <div class="tabbar">
+    <button class="tab-btn on" id="tabCustomer">👥 客户档案</button>
+    <button class="tab-btn" id="tabAssistant">🎙️ 个人助理</button>
+  </div>
+
+  <div id="pageCustomer">
+
   <div class="searchbar">
     <div class="searchbox">
       <span class="icon">🔍</span>
@@ -391,6 +479,79 @@
     <button class="btn ghost" id="btnDemo" style="margin-left:8px">看看示例长什么样</button>
   </div>
 
+  </div><!-- /pageCustomer -->
+
+  <!-- ============ 个人助理 ============ -->
+  <div id="pageAssistant" style="display:none">
+
+    <div class="wl-card">
+      <div class="wl-head">
+        <span class="wl-title">🎙️ 个人助理</span>
+        <span class="wl-sub">说一段或写一段，我帮你归类成工作记录</span>
+      </div>
+      <div class="wl-form">
+        <input id="wlProject" list="wlProjectList" placeholder="项目 / 事项（可不填，自动认）">
+        <datalist id="wlProjectList"></datalist>
+        <select id="wlCat">
+          <option value="">分类：自动识别</option>
+        </select>
+        <select id="wlStage">
+          <option value="">阶段：自动识别</option>
+        </select>
+      </div>
+      <div class="wl-inputrow">
+        <textarea id="wlInput" placeholder="例如：今天和海淀经信局过了一版低空平台方案，对方最关心数据安全，下周等他们反馈"></textarea>
+        <button class="mic-btn" id="wlMic" title="点一下开始说话">🎤</button>
+      </div>
+      <div class="wl-actions">
+        <label class="wl-auto"><input type="checkbox" id="wlAuto" checked> 说完自动保存</label>
+        <span class="wl-hint" id="wlHint"></span>
+        <button class="btn primary" id="wlSave">保存记录</button>
+      </div>
+    </div>
+
+    <div class="wl-stats" id="wlStats"></div>
+
+    <div class="wl-toolbar">
+      <div class="searchbox">
+        <span class="icon">🔍</span>
+        <input id="wlSearch" type="search" placeholder="搜记录内容 / 项目 / 阶段">
+      </div>
+      <div class="wl-view">
+        <button class="chip on" data-wv="time">按时间</button>
+        <button class="chip" data-wv="project">按项目</button>
+      </div>
+      <button class="btn ghost" id="wlExport" title="导出为 Excel 可打开的表格">导出</button>
+    </div>
+
+    <div class="chips" id="wlChips">
+      <button class="chip on" data-wc="all">全部</button>
+    </div>
+
+    <div id="wlList"></div>
+  </div><!-- /pageAssistant -->
+
+</div>
+
+<!-- ============ 工作记录编辑弹窗 ============ -->
+<div class="overlay" id="wlOverlay">
+  <div class="modal" style="max-width:560px">
+    <h2>工作记录</h2>
+    <div class="wl-form" style="margin-top:12px">
+      <input id="weDate" type="date">
+      <input id="weProject" list="wlProjectList" placeholder="项目 / 事项">
+      <select id="weCat"></select>
+      <select id="weStage"></select>
+    </div>
+    <div class="field"><textarea id="weText" style="min-height:120px" placeholder="记录内容"></textarea></div>
+    <div class="field"><label>下一步 / 待办（选填）</label><input id="weNext" placeholder="如：下周等对方反馈"></div>
+    <div class="modal-foot">
+      <button class="btn danger" id="weDelete">删除</button>
+      <div class="spacer"></div>
+      <button class="btn" id="weCancel">取消</button>
+      <button class="btn primary" id="weSave">保存</button>
+    </div>
+  </div>
 </div>
 
 <!-- ============ 表单弹窗 ============ -->
@@ -559,7 +720,11 @@
     sort: "recent",
     editingId: null,
     logs: [],
-    notes: []
+    notes: [],
+    worklogs: [],
+    wlQuery: "",
+    wlCat: "all",
+    wlView: "time"
   };
 
   function $(id){ return document.getElementById(id); }
@@ -1140,6 +1305,422 @@
     });
   }
 
+  // ============================================================
+  //  个人助理 —— 工作记录（分类 / 阶段 / 语音）
+  // ============================================================
+  var WL_KEY = "vip_worklogs_v1";
+
+  var WL_CATS = ["项目推进", "客户沟通", "方案研讨", "内部协作", "会议纪要", "学习复盘", "人脉资源", "其他"];
+  var WL_STAGES = ["线索期", "接洽期", "方案期", "招投标", "签约期", "交付期", "复盘期"];
+
+  function loadWorklogs(){
+    try{
+      var raw = localStorage.getItem(WL_KEY);
+      if(!raw) return [];
+      var arr = JSON.parse(raw);
+      return Array.isArray(arr) ? arr : [];
+    }catch(e){ return []; }
+  }
+  function saveWorklogs(){
+    try{ localStorage.setItem(WL_KEY, JSON.stringify(state.worklogs)); }
+    catch(e){ toast("保存失败：存储空间不足"); }
+  }
+  function wlToday(){
+    var d = new Date();
+    function p(n){ return n < 10 ? "0" + n : "" + n; }
+    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+  }
+
+  // 自动识别分类
+  function detectWlCat(t){
+    if(/招投标|招标|投标|标书|评标/.test(t)) return "招投标";
+    if(/方案|汇报|演示|PPT|过一版|评审/.test(t)) return "方案研讨";
+    if(/开会|会议|例会|会上|座谈|汇报会|发布/.test(t)) return "会议纪要";
+    if(/客户|对方|拜访|见面|打电话|沟通|反馈|需求|局|处|领导|老总/.test(t)) return "客户沟通";
+    if(/内部|团队|同事|下属|部门|协同|分工|周会|月会/.test(t)) return "内部协作";
+    if(/学习|复盘|总结|反思|读书|听课|培训|经验|教训/.test(t)) return "学习复盘";
+    if(/介绍|认识|朋友|引荐|人脉|圈子|资源/.test(t)) return "人脉资源";
+    if(/项目|推进|落地|启动|立项|进度|交付|验收|签约/.test(t)) return "项目推进";
+    return "其他";
+  }
+  // 自动识别阶段
+  function detectWlStage(t){
+    if(/复盘|总结|回顾|反思|教训/.test(t)) return "复盘期";
+    if(/交付|验收|上线|培训用户|运维|实施/.test(t)) return "交付期";
+    if(/签|合同|付款|回款|打款/.test(t)) return "签约期";
+    if(/招标|投标|标书|评标|采购公告/.test(t)) return "招投标";
+    if(/方案|报价|演示|汇报|过一版|评审|测算/.test(t)) return "方案期";
+    if(/第一次|见过|聊了聊|初步|接洽|认识|约了/.test(t)) return "接洽期";
+    if(/线索|听说|有人提|可能|机会|留意/.test(t)) return "线索期";
+    return "";
+  }
+  // 自动识别项目名（用书名号/引号/「关于xx」「xx项目」）
+  function detectWlProject(t){
+    var m = t.match(/《([^》]{2,20})》/);
+    if(m) return m[1];
+    m = t.match(/[「“"]([^”"]{2,20})[」”"]/);
+    if(m) return m[1];
+    // 找「…平台/系统/项目」：取名词前最多 4 个字，再去掉动词/虚词
+    var re = /(平台|系统|项目|工程|课题)/g, hit = null, mm;
+    while((mm = re.exec(t))) hit = mm;
+    if(hit){
+      var idx = hit.index;
+      var name = t.slice(Math.max(0, idx - 5), idx + hit[0].length);
+      // 反复剥掉句首的动词/虚词/量词，直到剩下名词
+      for(var k = 0; k < 4; k++){
+        var before = name;
+        name = name.replace(/^(一版|一稿|这个|那个|一个|一下|我们的|新的|和|与|跟|同|到|给|把|做|过|了|的|在|对|为|是|有|会|说|讲|谈|去|弄|按|用|版)/, "");
+        if(name === before) break;
+      }
+      if(name.length >= 3) return name;
+    }
+    return "";
+  }
+
+  // 自动识别下一步
+  function detectWlNext(t){
+    var m = t.match(/((?:下周|明天|后天|周[一二三四五六日天]|月底|下个月)[^。；\n]{0,26}(?:反馈|回复|确认|给|发|约|见|开会|汇报|报价|答复)[^。；\n]{0,10})/);
+    if(m) return m[1];
+    m = t.match(/(待办|下一步|下一步要|需要)[：:，,]?\s*([^。\n]{2,30})/);
+    if(m) return m[2];
+    return "";
+  }
+
+  function initWlSelects(){
+    var sc = $("wlCat"), ss = $("wlStage"), c1 = $("weCat"), c2 = $("weStage");
+    if(sc){
+      WL_CATS.forEach(function(c){
+        var o = document.createElement("option"); o.value = c; o.textContent = c; sc.appendChild(o);
+      });
+    }
+    if(ss){
+      WL_STAGES.forEach(function(c){
+        var o = document.createElement("option"); o.value = c; o.textContent = c; ss.appendChild(o);
+      });
+    }
+    if(c1){
+      c1.innerHTML = '<option value="">不选（自动）</option>';
+      WL_CATS.forEach(function(c){
+        var o = document.createElement("option"); o.value = c; o.textContent = c; c1.appendChild(o);
+      });
+    }
+    if(c2){
+      c2.innerHTML = '<option value="">不选</option>';
+      WL_STAGES.forEach(function(c){
+        var o = document.createElement("option"); o.value = c; o.textContent = c; c2.appendChild(o);
+      });
+    }
+  }
+
+  function renderWlProjectList(){
+    var dl = $("wlProjectList");
+    if(!dl) return;
+    var set = {};
+    state.worklogs.forEach(function(w){ if(w.project) set[w.project] = true; });
+    dl.innerHTML = Object.keys(set).map(function(p){
+      return '<option value="' + escapeHtml(p) + '"></option>';
+    }).join("");
+  }
+
+  function addWorklog(){
+    var input = $("wlInput");
+    var text = input.value.trim();
+    if(!text) { toast("说点什么再保存"); return; }
+
+    var project = $("wlProject").value.trim() || detectWlProject(text) || "未归类";
+    var cat = $("wlCat").value || detectWlCat(text);
+    var stage = $("wlStage").value || detectWlStage(text);
+    var next = detectWlNext(text);
+
+    var w = {
+      id: uid(),
+      date: wlToday(),
+      ts: Date.now(),
+      project: project,
+      cat: cat,
+      stage: stage,
+      text: text,
+      next: next
+    };
+    state.worklogs.unshift(w);
+    saveWorklogs();
+
+    input.value = "";
+    $("wlProject").value = "";
+    $("wlCat").value = "";
+    $("wlStage").value = "";
+    $("wlHint").textContent = "";
+
+    renderWl();
+    toast("已记下：" + cat + (stage ? " · " + stage : "") + " · " + project);
+  }
+
+  // 渲染统计
+  function renderWlStats(){
+    var el = $("wlStats");
+    if(!el) return;
+    var list = state.worklogs;
+    var total = list.length;
+    var today = wlToday();
+    var todayN = list.filter(function(w){ return w.date === today; }).length;
+    var projects = {};
+    list.forEach(function(w){ if(w.project && w.project !== "未归类") projects[w.project] = true; });
+    var cats = {};
+    list.forEach(function(w){ cats[w.cat] = (cats[w.cat] || 0) + 1; });
+    var topCat = "—", topN = 0;
+    Object.keys(cats).forEach(function(k){ if(cats[k] > topN){ topN = cats[k]; topCat = k; } });
+
+    el.innerHTML =
+      '<div class="wl-stat"><div class="n">' + total + '</div><div class="l">记录总数</div></div>' +
+      '<div class="wl-stat"><div class="n">' + todayN + '</div><div class="l">今天记的</div></div>' +
+      '<div class="wl-stat"><div class="n">' + Object.keys(projects).length + '</div><div class="l">涉及项目</div></div>' +
+      '<div class="wl-stat"><div class="n" style="font-size:14px">' + escapeHtml(topCat) + '</div><div class="l">最多的一类</div></div>';
+  }
+
+  // 渲染分类 chips
+  function renderWlChips(){
+    var el = $("wlChips");
+    if(!el) return;
+    var counts = { all: state.worklogs.length };
+    WL_CATS.forEach(function(c){ counts[c] = 0; });
+    state.worklogs.forEach(function(w){ counts[w.cat] = (counts[w.cat] || 0) + 1; });
+
+    var html = '<button class="chip' + (state.wlCat === "all" ? " on" : "") + '" data-wc="all">全部 ' + counts.all + '</button>';
+    WL_CATS.forEach(function(c){
+      if(!counts[c]) return;
+      html += '<button class="chip' + (state.wlCat === c ? " on" : "") + '" data-wc="' + c + '">' + c + ' ' + counts[c] + '</button>';
+    });
+    el.innerHTML = html;
+  }
+
+  function getWlFiltered(){
+    var q = (state.wlQuery || "").trim().toLowerCase();
+    return state.worklogs.filter(function(w){
+      if(state.wlCat !== "all" && w.cat !== state.wlCat) return false;
+      if(q){
+        var hay = [w.project, w.cat, w.stage, w.text, w.next, w.date].join(" ").toLowerCase();
+        if(hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  function wlItemHtml(w){
+    var badgeCls = "";
+    if(w.cat === "方案研讨") badgeCls = "c1";
+    else if(w.cat === "客户沟通") badgeCls = "c2";
+    else if(w.cat === "招投标") badgeCls = "c3";
+    else if(w.cat === "会议纪要") badgeCls = "c4";
+    var html = '<div class="wl-item" data-id="' + w.id + '">';
+    html += '<div class="wl-item-head">';
+    html += '<span class="wl-badge ' + badgeCls + '">' + escapeHtml(w.cat) + '</span>';
+    html += '<span class="wl-proj">' + escapeHtml(w.project || "未归类") + '</span>';
+    if(w.stage) html += '<span class="wl-stage">' + escapeHtml(w.stage) + '</span>';
+    html += '<span class="wl-date">' + escapeHtml(w.date) + '</span>';
+    html += '</div>';
+    html += '<div class="wl-text">' + escapeHtml(w.text) + '</div>';
+    if(w.next) html += '<div class="wl-next">→ 下一步：' + escapeHtml(w.next) + '</div>';
+    html += '</div>';
+    return html;
+  }
+
+  function renderWl(){
+    var listEl = $("wlList");
+    if(!listEl) return;
+    renderWlStats();
+    renderWlChips();
+    renderWlProjectList();
+
+    var list = getWlFiltered();
+    if(!list.length){
+      listEl.innerHTML = '<div class="wl-empty">还没有工作记录。<br>在上面的框里说一段话，或直接打字，点保存就行。</div>';
+      return;
+    }
+
+    if(state.wlView === "project"){
+      var groups = {};
+      list.forEach(function(w){
+        var k = w.project || "未归类";
+        if(!groups[k]) groups[k] = [];
+        groups[k].push(w);
+      });
+      var keys = Object.keys(groups).sort(function(a,b){
+        if(a === "未归类") return 1;
+        if(b === "未归类") return -1;
+        return groups[b].length - groups[a].length;
+      });
+      var h = "";
+      keys.forEach(function(k){
+        h += '<div class="wl-grouphead"><span class="wl-groupname">📁 ' + escapeHtml(k) + '</span>' +
+             '<span class="wl-groupcount">' + groups[k].length + ' 条</span></div>';
+        h += groups[k].map(wlItemHtml).join("");
+      });
+      listEl.innerHTML = h;
+    } else {
+      var html = "";
+      var lastDate = "";
+      list.forEach(function(w){
+        if(w.date !== lastDate){
+          lastDate = w.date;
+          html += '<div class="wl-datehead">📅 ' + escapeHtml(w.date) + '</div>';
+        }
+        html += wlItemHtml(w);
+      });
+      listEl.innerHTML = html;
+    }
+
+    listEl.querySelectorAll(".wl-item").forEach(function(el){
+      el.addEventListener("click", function(){ openWlEdit(el.dataset.id); });
+    });
+  }
+
+  // ---------- 工作记录编辑 ----------
+  var wlEditingId = null;
+
+  function openWlEdit(id){
+    var w = state.worklogs.find(function(x){ return x.id === id; });
+    if(!w) return;
+    wlEditingId = id;
+    $("weDate").value = w.date || wlToday();
+    $("weProject").value = w.project || "";
+    $("weCat").value = w.cat || "";
+    $("weStage").value = w.stage || "";
+    $("weText").value = w.text || "";
+    $("weNext").value = w.next || "";
+    $("wlOverlay").classList.add("open");
+  }
+  function closeWlEdit(){
+    $("wlOverlay").classList.remove("open");
+    wlEditingId = null;
+  }
+  function saveWlEdit(){
+    var w = state.worklogs.find(function(x){ return x.id === wlEditingId; });
+    if(!w) return;
+    w.date = $("weDate").value || wlToday();
+    w.project = $("weProject").value.trim() || "未归类";
+    w.cat = $("weCat").value || "其他";
+    w.stage = $("weStage").value || "";
+    w.text = $("weText").value.trim();
+    w.next = $("weNext").value.trim();
+    saveWorklogs();
+    closeWlEdit();
+    renderWl();
+    toast("已更新");
+  }
+  function deleteWlEdit(){
+    if(!wlEditingId) return;
+    state.worklogs = state.worklogs.filter(function(x){ return x.id !== wlEditingId; });
+    saveWorklogs();
+    closeWlEdit();
+    renderWl();
+    toast("已删除");
+  }
+
+  // ---------- 导出工作记录 CSV ----------
+  function exportWlCSV(){
+    var cols = [["日期","date"],["项目","project"],["分类","cat"],["阶段","stage"],["内容","text"],["下一步","next"]];
+    var lines = [cols.map(function(c){ return c[0]; }).join(",")];
+    state.worklogs.forEach(function(w){
+      lines.push(cols.map(function(col){
+        var v = safe(w[col[1]]).replace(/"/g, '""');
+        return '"' + v + '"';
+      }).join(","));
+    });
+    var blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
+    download(blob, "工作记录_" + stamp() + ".csv");
+  }
+
+  // ---------- 语音识别（Web Speech API）----------
+  var wlRec = null;
+  var wlListening = false;
+
+  function wlSpeechSupport(){
+    return !!(window.SpeechRecognition || window.webkitSpeechRecognition);
+  }
+
+  function toggleMic(){
+    var btn = $("wlMic");
+    var hint = $("wlHint");
+
+    if(wlListening){
+      try{ wlRec && wlRec.stop(); }catch(e){}
+      return;
+    }
+
+    if(!wlSpeechSupport()){
+      hint.textContent = "这个浏览器不支持语音，点输入框用键盘上的话筒";
+      toast("用键盘上的话筒图标也可以听写");
+      $("wlInput").focus();
+      return;
+    }
+
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    wlRec = new SR();
+    wlRec.lang = "zh-CN";
+    wlRec.continuous = true;
+    wlRec.interimResults = true;
+
+    var input = $("wlInput");
+    var baseText = input.value;
+
+    wlRec.onstart = function(){
+      wlListening = true;
+      btn.classList.add("listening");
+      btn.textContent = "⏹";
+      hint.textContent = "正在听…说完再点一下";
+    };
+
+    wlRec.onresult = function(e){
+      var finalText = "", interim = "";
+      for(var i = e.resultIndex; i < e.results.length; i++){
+        var r = e.results[i];
+        if(r.isFinal) finalText += r[0].transcript;
+        else interim += r[0].transcript;
+      }
+      input.value = baseText + finalText + interim;
+    };
+
+    wlRec.onerror = function(e){
+      wlListening = false;
+      btn.classList.remove("listening");
+      btn.textContent = "🎤";
+      if(e.error === "not-allowed" || e.error === "service-not-allowed"){
+        hint.textContent = "没有麦克风权限，去设置里打开";
+      } else if(e.error === "no-speech"){
+        hint.textContent = "没听到声音，再试一次";
+      } else {
+        hint.textContent = "语音识别中断，可改用键盘话筒";
+      }
+    };
+
+    wlRec.onend = function(){
+      wlListening = false;
+      btn.classList.remove("listening");
+      btn.textContent = "🎤";
+      if(hint.textContent.indexOf("正在听") === 0) hint.textContent = "";
+
+      var text = $("wlInput").value.trim();
+      if(text && $("wlAuto").checked){
+        addWorklog();
+      }
+    };
+
+    try{ wlRec.start(); }
+    catch(e){
+      hint.textContent = "语音启动失败，可改用键盘话筒";
+    }
+  }
+
+  // ---------- 标签页切换 ----------
+  function switchTab(which){
+    var isCust = (which === "customer");
+    $("pageCustomer").style.display = isCust ? "" : "none";
+    $("pageAssistant").style.display = isCust ? "none" : "";
+    $("tabCustomer").classList.toggle("on", isCust);
+    $("tabAssistant").classList.toggle("on", !isCust);
+    window.scrollTo(0, 0);
+  }
+
   function renderToday(){
     var box = $("todayBox");
     if(!box) return;
@@ -1625,6 +2206,64 @@
     document.addEventListener("keydown", function(e){
       if(e.key === "Escape" && $("overlay").classList.contains("open")) closeForm();
       if(e.key === "Enter" && e.metaKey && $("overlay").classList.contains("open")) saveForm();
+      if(e.key === "Escape" && $("wlOverlay").classList.contains("open")) closeWlEdit();
+    });
+
+    // 标签页
+    $("tabCustomer").addEventListener("click", function(){ switchTab("customer"); });
+    $("tabAssistant").addEventListener("click", function(){ switchTab("assistant"); });
+
+    // 个人助理
+    $("wlSave").addEventListener("click", addWorklog);
+    $("wlMic").addEventListener("click", toggleMic);
+    $("wlInput").addEventListener("keydown", function(e){
+      if(e.key === "Enter" && (e.metaKey || e.ctrlKey)){ e.preventDefault(); addWorklog(); }
+    });
+    $("wlSearch").addEventListener("input", function(e){
+      state.wlQuery = e.target.value;
+      renderWl();
+    });
+    $("wlChips").addEventListener("click", function(e){
+      var chip = e.target.closest(".chip");
+      if(!chip) return;
+      state.wlCat = chip.dataset.wc;
+      renderWl();
+    });
+    $("wlExport").addEventListener("click", exportWlCSV);
+    $("wlList").addEventListener("click", function(e){
+      // 由 renderWl 里绑定的点击处理
+    });
+
+    // 视图切换（按时间 / 按项目）
+    document.querySelectorAll("#pageAssistant .wl-view .chip").forEach(function(b){
+      b.addEventListener("click", function(){
+        document.querySelectorAll("#pageAssistant .wl-view .chip").forEach(function(x){ x.classList.remove("on"); });
+        b.classList.add("on");
+        state.wlView = b.dataset.wv;
+        renderWl();
+      });
+    });
+
+    // 工作记录编辑弹窗
+    $("weSave").addEventListener("click", saveWlEdit);
+    $("weCancel").addEventListener("click", closeWlEdit);
+    $("weDelete").addEventListener("click", deleteWlEdit);
+    $("wlOverlay").addEventListener("click", function(e){
+      if(e.target === $("wlOverlay")) closeWlEdit();
+    });
+
+    // 输入时自动预览分类
+    var wlInput = $("wlInput");
+    wlInput.addEventListener("input", function(){
+      var t = wlInput.value.trim();
+      var hint = $("wlHint");
+      if(!t){ hint.textContent = ""; return; }
+      var c = detectWlCat(t), st = detectWlStage(t), pj = detectWlProject(t);
+      var parts = [];
+      if(c) parts.push(c);
+      if(st) parts.push(st);
+      if(pj) parts.push("「" + pj + "」");
+      hint.textContent = parts.length ? ("会记成：" + parts.join(" · ")) : "";
     });
   }
 
@@ -1682,9 +2321,12 @@
   // ---------- 启动 ----------
   state.customers = load();
   state.notes = loadNotes();
+  state.worklogs = loadWorklogs();
+  initWlSelects();
   bind();
   renderAll();
   renderNotes();
+  renderWl();
   maybeDailyCheck();
 
 })();
