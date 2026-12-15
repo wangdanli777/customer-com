@@ -88,6 +88,95 @@
     border-radius:14px; padding:14px 16px; margin-bottom:16px;
   }
   .bday-box h2{font-size:13px;margin:0 0 10px;color:var(--warn);font-weight:600;letter-spacing:.5px}
+  /* ---------- 随手记 ---------- */
+  .capture{
+    background:linear-gradient(160deg,#f4effe 0%,#fbf9ff 70%,#fff 100%);
+    border:1px solid #e2d8f8; border-radius:20px; padding:14px 15px 12px;
+    margin-bottom:16px; box-shadow:0 4px 14px rgba(130,105,215,.08);
+  }
+  .capture-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+  .capture-title{font-size:14px;font-weight:700;color:#4b3f70}
+  .capture-sub{font-size:12px;color:#9487b4}
+  .capture-row{display:flex;gap:8px}
+  .capture textarea{
+    flex:1; border:1px solid #ddd0f5; border-radius:12px; padding:9px 11px;
+    font-size:14px; font-family:inherit; color:var(--ink); resize:none;
+    min-height:44px; outline:none; background:#fff;
+  }
+  .capture textarea:focus{border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+  .capture-send{
+    border:none; background:var(--accent); color:#fff; border-radius:12px;
+    padding:0 16px; font-size:14px; font-weight:600; cursor:pointer; font-family:inherit;
+    box-shadow:0 4px 12px rgba(138,106,224,.3);
+  }
+  .capture-send:active{transform:scale(.97)}
+  .cap-list{margin-top:10px}
+  .cap-item{
+    display:flex; gap:8px; align-items:flex-start; padding:8px 0;
+    border-top:1px dashed #e9e0f8; font-size:13px;
+  }
+  .cap-item:first-child{border-top:none}
+  .cap-kind{
+    flex:0 0 auto; font-size:11px; padding:2px 8px; border-radius:999px;
+    background:#efe8fd; color:#6b52c8; white-space:nowrap; font-weight:600;
+  }
+  .cap-kind.act{background:#fdf1dc;color:#b8741f}
+  .cap-kind.money{background:#e6f5ec;color:#2f7a52}
+  .cap-kind.who{background:#e8eefb;color:#3a5f9e}
+  .cap-text{flex:1; color:var(--ink); line-height:1.5; word-break:break-all}
+  .cap-meta{font-size:11.5px; color:#a79ec0; margin-top:2px}
+  .cap-del{
+    border:none; background:transparent; color:#c9bfe0; cursor:pointer;
+    font-size:15px; line-height:1; padding:0 2px;
+  }
+  .cap-del:hover{color:#c2444c}
+
+  /* ---------- 盘点 ---------- */
+  .overlay.review .modal{max-width:720px}
+  .review-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+  .review-cell{background:#faf7ff;border:1px solid #e8e0f8;border-radius:14px;padding:10px 12px}
+  .review-cell .num{font-size:20px;font-weight:700;color:#4b3f70;font-variant-numeric:tabular-nums}
+  .review-cell .lbl{font-size:11.5px;color:#8b7fae;margin-top:2px}
+  .review-h{font-size:13px;font-weight:700;color:#4b3f70;margin:14px 0 8px}
+  .bar-row{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:12.5px}
+  .bar-name{flex:0 0 68px;color:#6b5c96}
+  .bar-track{flex:1;height:10px;background:#f2ecfd;border-radius:999px;overflow:hidden}
+  .bar-fill{height:100%;background:linear-gradient(90deg,#a98bf0,#8256e0);border-radius:999px}
+  .bar-num{flex:0 0 40px;text-align:right;color:#8b7fae;font-variant-numeric:tabular-nums}
+  .review-list{font-size:13px}
+  .review-item{display:flex;gap:8px;padding:6px 0;border-top:1px dashed #e9e0f8;align-items:center;cursor:pointer}
+  .review-item:first-child{border-top:none}
+  .review-item .rn{font-weight:600;color:#3b3160}
+  .review-item .ro{color:#9487b4;font-size:12px;margin-left:auto;text-align:right}
+
+  /* ---------- 今日页 ---------- */
+  .today{
+    background:linear-gradient(160deg,#f0e8fe 0%,#faf6ff 55%,#fff 100%);
+    border:1px solid #ddd0f5; border-radius:20px; padding:16px 16px 12px;
+    margin-bottom:16px; box-shadow:0 4px 14px rgba(130,105,215,.10);
+  }
+  .today-head{display:flex;align-items:baseline;gap:8px;margin-bottom:4px;flex-wrap:wrap}
+  .today-date{font-size:15px;font-weight:700;color:#4b3f70}
+  .today-sub{font-size:12.5px;color:#8b7fae}
+  .today-greet{font-size:13px;color:#6b52c8;font-weight:600;margin-bottom:10px}
+  .today-section{margin-top:10px}
+  .today-label{font-size:11.5px;color:#8b7fae;letter-spacing:.5px;margin-bottom:6px;font-weight:600}
+  .today-row{display:flex;align-items:center;gap:9px;padding:7px 0;border-top:1px dashed #e9e0f8;font-size:13.5px;cursor:pointer}
+  .today-row:first-of-type{border-top:none;padding-top:2px}
+  .today-row:hover{color:#6b52c8}
+  .today-chip{font-size:11px;padding:1px 7px;border-radius:999px;background:#efe8fd;color:#6b52c8;white-space:nowrap;flex:0 0 auto}
+  .today-chip.red{background:#fdecee;color:#c2444c}
+  .today-chip.warm{background:#fdf1dc;color:#b8741f}
+  .today-name{font-weight:600;color:#3b3160}
+  .today-org{font-size:12px;color:#9487b4;margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:38%}
+  .today-empty{font-size:13px;color:#a79ec0;padding:6px 0}
+  .today-quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .today-quick button{
+    border:1px solid #d9ccf4;background:#fff;color:#6b52c8;border-radius:999px;
+    padding:5px 11px;font-size:12.5px;cursor:pointer;font-family:inherit;
+  }
+  .today-quick button:hover{background:#efe8fd}
+
   .due-box{
     background:linear-gradient(180deg,#f5f0ff,#fff); border:1px solid #ddd0f5;
     border-radius:14px; padding:14px 16px; margin-bottom:16px;
@@ -234,6 +323,33 @@
     </select>
   </div>
 
+  <div class="capture" id="captureBox">
+    <div class="capture-head">
+      <span class="capture-title">📝 随手记</span>
+      <span class="capture-sub">说一句话，我帮你归类</span>
+      <button class="btn ghost" id="btnReview" style="margin-left:auto;padding:4px 10px;font-size:12.5px">📊 盘点</button>
+    </div>
+    <div class="capture-row">
+      <textarea id="capInput" placeholder="如：苏局说下周三有空见面，预算 300 万左右"></textarea>
+      <button class="capture-send" id="capSend">记下</button>
+    </div>
+    <div class="cap-list" id="capList"></div>
+  </div>
+
+  <div class="today" id="todayBox">
+    <div class="today-head">
+      <span class="today-date" id="todayDate"></span>
+      <span class="today-sub" id="todayCount"></span>
+    </div>
+    <div class="today-greet" id="todayGreet"></div>
+    <div id="todayBody"></div>
+    <div class="today-quick">
+      <button id="tqToday">只看今天要做的</button>
+      <button id="tqWeek">看本周</button>
+      <button id="tqBday">看近期生日</button>
+    </div>
+  </div>
+
   <div class="stats">
     <div class="stat"><div class="n" id="stTotal">0</div><div class="l">客户总数</div></div>
     <div class="stat"><div class="n" id="stCore">0</div><div class="l">核心客户</div></div>
@@ -368,6 +484,22 @@
       <div class="field full"><label>他关心什么（关注点 / 诉求）</label><input id="f_focus" placeholder="如：年底考核指标 / 数据安全 / 区里排名"></div>
     </div>
 
+    <div class="sec-title">意向与竞争</div>
+    <div class="grid">
+      <div class="field"><label>意向强度</label>
+        <select id="f_intent">
+          <option value="">请选择</option>
+          <option value="高">高 — 明确要买，在推进</option>
+          <option value="中">中 — 有兴趣，在观望</option>
+          <option value="低">低 — 只是知道，没需求</option>
+          <option value="暂无">暂无 — 先维护关系</option>
+        </select>
+      </div>
+      <div class="field"><label>预算 / 金额（万元）</label><input id="f_budget" placeholder="如：300 或 待定"></div>
+      <div class="field"><label>竞争对手 / 他在看谁</label><input id="f_competitor" placeholder="如：超图 / 中科星图 / 还得问"></div>
+      <div class="field"><label>上级 / 关键影响人</label><input id="f_boss" placeholder="如：他的分管领导是谁、谁说了算"></div>
+    </div>
+
     <div class="sec-title">个人情况</div>
     <div class="grid">
       <div class="field"><label>爱好</label><input id="f_hobby" placeholder="如：跑步 / 羽毛球 / 喝茶"></div>
@@ -400,6 +532,19 @@
   </div>
 </div>
 
+<!-- ============ 盘点弹窗 ============ -->
+<div class="overlay review" id="reviewOverlay">
+  <div class="modal">
+    <h2 style="margin-bottom:4px">📊 客户盘点</h2>
+    <div style="font-size:12.5px;color:#9487b4;margin-bottom:14px" id="reviewSub"></div>
+    <div id="reviewBody"></div>
+    <div class="modal-foot">
+      <div class="spacer"></div>
+      <button class="btn" id="reviewClose">关闭</button>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast"></div>
 
 <script>
@@ -413,7 +558,8 @@
     quick: "all",
     sort: "recent",
     editingId: null,
-    logs: []
+    logs: [],
+    notes: []
   };
 
   function $(id){ return document.getElementById(id); }
@@ -504,6 +650,7 @@
           c.name,c.company,c.title,c.phone,c.wechat,c.email,c.hometown,c.school,
           c.region,c.gender,c.orgType,c.industry,c.landline,c.address,
           c.birthdayLunar,c.level,c.role,c.source,c.referrer,c.intimacy,c.stage,c.contract,c.focus,
+          c.intent,c.budget,c.competitor,c.boss,
           c.hobby,c.family,c.style,c.taboo,c.dining,c.tags,c.note,c.nextAction
         ].filter(Boolean).join(" ").toLowerCase();
         return hay.indexOf(q) !== -1;
@@ -702,7 +849,398 @@
     });
   }
 
+  // ---------- 随手记：本地智能分类 ----------
+  var NOTE_KEY = "vip_quick_notes_v1";
+
+  function loadNotes(){
+    try{
+      var raw = localStorage.getItem(NOTE_KEY);
+      if(!raw) return [];
+      var arr = JSON.parse(raw);
+      return Array.isArray(arr) ? arr : [];
+    }catch(e){ return []; }
+  }
+  function saveNotes(){
+    try{ localStorage.setItem(NOTE_KEY, JSON.stringify(state.notes)); }catch(e){}
+  }
+
+  // 把一句话拆出：类型、日期、涉及客户
+  function parseNote(text){
+    var t = text.trim();
+    var res = { kind: "备忘", date: "", customerId: "", action: "" };
+
+    // 1) 找客户：匹配任意客户姓名 / 单位 / 简称
+    var hit = null;
+    state.customers.forEach(function(c){
+      if(hit) return;
+      var names = [c.name, c.company].filter(Boolean);
+      names.forEach(function(n){
+        if(hit) return;
+        var key = String(n).replace(/[（）()·\s]/g, "");
+        if(key.length >= 2 && t.indexOf(key) !== -1) hit = c;
+      });
+      // 姓名里的关键词（如 苏局 / 李处），去掉前缀后再匹配
+      if(!hit && c.name){
+        var parts = String(c.name).split(/[·•\s、,，/]/).filter(function(x){ return x && x.length >= 2; });
+        // 同时把最后一段（通常就是「苏局」）单独拿出来试
+        if(parts.length) parts.push(parts[parts.length - 1]);
+        for(var i = 0; i < parts.length; i++){
+          if(t.indexOf(parts[i]) !== -1){ hit = c; break; }
+        }
+        // 如果姓名是「苏局」这类两字，试一下去掉姓之后的称呼
+        if(!hit && parts.length){
+          var last = parts[parts.length - 1];
+          if(last.length >= 3){
+            var tail = last.slice(-2);
+            if(t.indexOf(tail) !== -1) hit = c;
+          }
+        }
+      }
+    });
+    if(hit){ res.customerId = hit.id; res.customerName = hit.name; }
+
+    // 2) 找日期：下周X / 明天 / 后天 / 周X / X月X日
+    var now = new Date();
+    function fmt(d){
+      var p = function(n){ return n < 10 ? "0" + n : "" + n; };
+      return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+    }
+    var wkMap = { "日":0, "天":0, "一":1, "二":2, "三":3, "四":4, "五":5, "六":6 };
+    var m1 = t.match(/(下周|本周|这周)?(周|星期)([一二三四五六日天])/);
+    if(m1){
+      var target = wkMap[m1[3]];
+      var d = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      var diff = (target - d.getDay() + 7) % 7;
+      if(diff === 0) diff = 7;
+      d.setDate(d.getDate() + diff);
+      if(m1[1] === "下周") d.setDate(d.getDate() + 7);
+      res.date = fmt(d);
+    } else if(t.indexOf("明天") !== -1){
+      var d2 = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+      res.date = fmt(d2);
+    } else if(t.indexOf("后天") !== -1){
+      var d3 = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 2);
+      res.date = fmt(d3);
+    } else if(t.indexOf("今天") !== -1 || t.indexOf("今晚") !== -1){
+      res.date = fmt(new Date(now.getFullYear(), now.getMonth(), now.getDate()));
+    } else {
+      var m2 = t.match(/(\d{1,2})月(\d{1,2})[日号]/);
+      if(m2){
+        var d4 = new Date(now.getFullYear(), Number(m2[1]) - 1, Number(m2[2]));
+        res.date = fmt(d4);
+      }
+    }
+
+    // 3) 分类：动作 / 金额 / 人物关系 / 备忘
+    if(/预算|万|元|报价|价格|金额|合同额|付款|打款|回款/.test(t)){
+      res.kind = "金额";
+    } else if(/见面|拜访|约|打电话|电话|开会|汇报|沟通|发材料|发过去|跟进|安排|见面聊|请客|吃饭/.test(t)){
+      res.kind = "行动";
+      res.action = t;
+    } else if(/介绍|认识|朋友|领导|局长|处长|书记|董事长|总|老师/.test(t)){
+      res.kind = "人物";
+    } else {
+      res.kind = "备忘";
+    }
+
+    return res;
+  }
+
+  function addNote(){
+    var input = $("capInput");
+    var text = input.value.trim();
+    if(!text) return;
+
+    var parsed = parseNote(text);
+    var now = new Date();
+    function p(n){ return n < 10 ? "0" + n : "" + n; }
+    var today = now.getFullYear() + "-" + p(now.getMonth() + 1) + "-" + p(now.getDate());
+
+    var note = {
+      id: uid(),
+      text: text,
+      kind: parsed.kind,
+      date: parsed.date,
+      customerId: parsed.customerId || "",
+      createdAt: today,
+      done: false
+    };
+
+    state.notes = state.notes || [];
+    state.notes.unshift(note);
+    if(state.notes.length > 200) state.notes.length = 200;
+    saveNotes();
+
+    input.value = "";
+
+    // 如果识别到客户 + 日期，自动写回该客户的「下次跟进」
+    if(note.customerId && note.date){
+      var c = state.customers.find(function(x){ return x.id === note.customerId; });
+      if(c){
+        c.nextDate = note.date;
+        if(!c.nextAction) c.nextAction = text.slice(0, 30);
+        persist();
+        renderAll();
+        toast("已记为「" + (note.customerName || "客户") + "」的跟进，日期 " + note.date);
+      }
+    } else if(note.customerId){
+      var c2 = state.customers.find(function(x){ return x.id === note.customerId; });
+      if(c2){
+        c2.logs = c2.logs || [];
+        c2.logs.push({ date: today, text: text });
+        persist();
+        renderAll();
+        toast("已写入「" + c2.name + "」的跟进记录");
+      }
+    } else {
+      toast("已记下（" + note.kind + "）");
+    }
+
+    renderNotes();
+  }
+
+  function renderNotes(){
+    var el = $("capList");
+    if(!el) return;
+    state.notes = state.notes || [];
+    var list = state.notes.slice(0, 5);
+    if(!list.length){ el.innerHTML = ""; return; }
+
+    el.innerHTML = list.map(function(n){
+      var kindCls = n.kind === "行动" ? "act" : (n.kind === "金额" ? "money" : (n.kind === "人物" ? "who" : ""));
+      var meta = [];
+      if(n.date) meta.push("📅 " + n.date);
+      if(n.customerName) meta.push("👤 " + n.customerName);
+      meta.push(n.createdAt || "");
+      return '<div class="cap-item">' +
+        '<span class="cap-kind ' + kindCls + '">' + escapeHtml(n.kind) + '</span>' +
+        '<span class="cap-text">' + escapeHtml(n.text) +
+          '<div class="cap-meta">' + escapeHtml(meta.join(" · ")) + '</div>' +
+        '</span>' +
+        '<button class="cap-del" data-id="' + n.id + '" title="删除">×</button>' +
+        '</div>';
+    }).join("");
+
+    el.querySelectorAll(".cap-del").forEach(function(b){
+      b.addEventListener("click", function(){
+        state.notes = (state.notes || []).filter(function(x){ return x.id !== b.dataset.id; });
+        saveNotes();
+        renderNotes();
+        toast("已删除");
+      });
+    });
+  }
+
+  // ---------- 客户盘点 ----------
+  function openReview(){
+    var box = $("reviewOverlay");
+    var list = state.customers;
+    var total = list.length;
+
+    // 意向分布
+    var intents = { "高": 0, "中": 0, "低": 0, "暂无": 0, "未填": 0 };
+    list.forEach(function(c){
+      var k = c.intent || "未填";
+      if(intents[k] === undefined) intents[k] = 0;
+      intents[k]++;
+    });
+
+    // 合作阶段分布
+    var stages = {};
+    list.forEach(function(c){
+      var k = c.stage || "未填";
+      stages[k] = (stages[k] || 0) + 1;
+    });
+
+    // 客户等级分布
+    var levels = { "核心": 0, "重要": 0, "一般": 0 };
+    list.forEach(function(c){ if(levels[c.level] !== undefined) levels[c.level]++; });
+
+    // 金额合计
+    var budgetSum = 0;
+    list.forEach(function(c){
+      var v = parseFloat(String(c.budget || "").replace(/[^0-9.]/g, ""));
+      if(!isNaN(v)) budgetSum += v;
+    });
+
+    // 需要关注的人：高意向但很久没联系 / 已过期
+    var urgent = [];
+    list.forEach(function(c){
+      var sc = daysSince(c.lastContact);
+      var du = daysUntil(c.nextDate);
+      if(c.intent === "高" && (sc === null || sc >= 30)) urgent.push({ c: c, why: "高意向 · " + (sc === null ? "未联系" : sc + "天没联系") });
+      else if(du !== null && du < 0) urgent.push({ c: c, why: "跟进的日期已过期 " + Math.abs(du) + " 天" });
+    });
+
+    // 预算待定的高意向
+    var noBudget = list.filter(function(c){ return c.intent === "高" && !c.budget; });
+
+    var html = '';
+
+    html += '<div class="review-grid">';
+    html += '<div class="review-cell"><div class="num">' + total + '</div><div class="lbl">客户总数</div></div>';
+    html += '<div class="review-cell"><div class="num">' + (levels["核心"] || 0) + '</div><div class="lbl">核心客户</div></div>';
+    html += '<div class="review-cell"><div class="num">' + (intents["高"] || 0) + '</div><div class="lbl">高意向</div></div>';
+    html += '<div class="review-cell"><div class="num">' + (budgetSum ? budgetSum.toFixed(0) : 0) + '</div><div class="lbl">预算合计(万)</div></div>';
+    html += '</div>';
+
+    // 意向分布
+    html += '<div class="review-h">意向强度分布</div>';
+    var intentOrder = ["高", "中", "低", "暂无", "未填"];
+    intentOrder.forEach(function(k){
+      var n = intents[k] || 0;
+      if(!n) return;
+      var pct = total ? Math.round(n / total * 100) : 0;
+      html += '<div class="bar-row"><span class="bar-name">' + k + '</span>' +
+        '<span class="bar-track"><span class="bar-fill" style="width:' + pct + '%"></span></span>' +
+        '<span class="bar-num">' + n + '</span></div>';
+    });
+
+    // 合作阶段
+    html += '<div class="review-h">合作阶段分布</div>';
+    Object.keys(stages).forEach(function(k){
+      var n = stages[k];
+      var pct = total ? Math.round(n / total * 100) : 0;
+      html += '<div class="bar-row"><span class="bar-name">' + escapeHtml(k) + '</span>' +
+        '<span class="bar-track"><span class="bar-fill" style="width:' + pct + '%"></span></span>' +
+        '<span class="bar-num">' + n + '</span></div>';
+    });
+
+    // 需要马上关注
+    html += '<div class="review-h">⚠️ 需要马上关注（' + urgent.length + '）</div>';
+    if(!urgent.length){
+      html += '<div style="font-size:13px;color:#a79ec0">暂时没有紧急的，挺好。</div>';
+    } else {
+      html += '<div class="review-list">' + urgent.slice(0, 12).map(function(x){
+        return '<div class="review-item" data-id="' + x.c.id + '">' +
+          '<span class="rn">' + escapeHtml(x.c.name || "未命名") + '</span>' +
+          '<span class="ro">' + escapeHtml(x.why) + '</span></div>';
+      }).join("") + '</div>';
+    }
+
+    // 高意向但未填预算
+    if(noBudget.length){
+      html += '<div class="review-h">高意向但没填预算（' + noBudget.length + '）</div>';
+      html += '<div class="review-list">' + noBudget.slice(0, 10).map(function(c){
+        return '<div class="review-item" data-id="' + c.id + '">' +
+          '<span class="rn">' + escapeHtml(c.name || "未命名") + '</span>' +
+          '<span class="ro">' + escapeHtml(c.company || "") + '</span></div>';
+      }).join("") + '</div>';
+    }
+
+    $("reviewBody").innerHTML = html;
+    $("reviewSub").textContent = "统计时间：" + new Date().toLocaleString("zh-CN");
+    box.classList.add("open");
+
+    $("reviewBody").querySelectorAll(".review-item").forEach(function(el){
+      el.addEventListener("click", function(){
+        box.classList.remove("open");
+        openForm(el.dataset.id);
+      });
+    });
+  }
+
+  function renderToday(){
+    var box = $("todayBox");
+    if(!box) return;
+
+    var now = new Date();
+    var wk = ["日","一","二","三","四","五","六"][now.getDay()];
+    var md = (now.getMonth() + 1) + "月" + now.getDate() + "日";
+    $("todayDate").textContent = md + " 星期" + wk;
+
+    var h = now.getHours();
+    var greet = h < 6 ? "夜深了" : (h < 9 ? "早" : (h < 12 ? "上午好" : (h < 14 ? "午安" : (h < 18 ? "下午好" : "晚上好"))));
+    $("todayGreet").textContent = greet + "。今天要处理的事：";
+
+    var due = [], bday = [], stale = [], week = [];
+    state.customers.forEach(function(c){
+      var d = daysUntil(c.nextDate);
+      if(d !== null && d <= 0) due.push({ c: c, d: d });
+      else if(d !== null && d <= 7) week.push({ c: c, d: d });
+      var b = daysToBirthday(c.birthday);
+      if(b !== null && b <= 7) bday.push({ c: c, d: b });
+      var sc = daysSince(c.lastContact);
+      if(sc === null || sc >= 60) stale.push({ c: c, n: sc });
+    });
+    due.sort(function(a,b){ return a.d - b.d; });
+    week.sort(function(a,b){ return a.d - b.d; });
+    bday.sort(function(a,b){ return a.d - b.d; });
+
+    $("todayCount").textContent = "今天 " + due.length + " 件 · 生日 " + bday.length + " 位 · 本周 " + week.length + " 件";
+
+    function row(c, left, cls){
+      var org = [c.company, c.title].filter(Boolean).join(" · ");
+      return '<div class="today-row" data-id="' + c.id + '">' +
+        '<span class="today-chip ' + (cls || '') + '">' + escapeHtml(left) + '</span>' +
+        '<span class="today-name">' + escapeHtml(c.name || "未命名") + '</span>' +
+        '<span class="today-org">' + escapeHtml(org) + '</span>' +
+        '</div>';
+    }
+
+    var out = "";
+
+    if(due.length){
+      out += '<div class="today-section"><div class="today-label">📌 今天/已过期 · 该联系</div>';
+      out += due.map(function(x){
+        var t = x.d < 0 ? ("过期" + Math.abs(x.d) + "天") : "今天";
+        return row(x.c, t, "red");
+      }).join("") + '</div>';
+    }
+
+    if(bday.length){
+      out += '<div class="today-section"><div class="today-label">🎂 7 天内生日</div>';
+      out += bday.map(function(x){
+        return row(x.c, x.d === 0 ? "今天生日" : (x.d + "天后"), "warm");
+      }).join("") + '</div>';
+    }
+
+    if(week.length){
+      out += '<div class="today-section"><div class="today-label">📅 本周要跟进</div>';
+      out += week.map(function(x){
+        return row(x.c, x.d === 0 ? "今天" : (x.d + "天后"), "");
+      }).join("") + '</div>';
+    }
+
+    if(!due.length && !bday.length && !week.length && stale.length){
+      out += '<div class="today-section"><div class="today-label">😌 今天没有硬性安排</div>';
+      out += '<div class="today-empty">但有 ' + stale.length + ' 位客户已经 60 天以上没联系了，可以挑两位发个消息。</div></div>';
+    }
+
+    if(!state.customers.length){
+      out = '<div class="today-empty">还没有客户。先在下面添加第一位，这里就会开始显示「今天要做什么」。</div>';
+    }
+
+    var body = $("todayBody");
+    body.innerHTML = out;
+    body.querySelectorAll(".today-row").forEach(function(el){
+      el.addEventListener("click", function(){ openForm(el.dataset.id); });
+    });
+
+    // 快捷按钮
+    var btnToday = $("tqToday"), btnWeek = $("tqWeek"), btnBday = $("tqBday");
+    if(btnToday) btnToday.onclick = function(){
+      state.quick = "due"; state.query = ""; $("search").value = "";
+      syncChips(); renderAll();
+    };
+    if(btnWeek) btnWeek.onclick = function(){
+      state.quick = "all"; state.query = ""; $("search").value = "";
+      syncChips(); renderAll();
+    };
+    if(btnBday) btnBday.onclick = function(){
+      state.quick = "birthday"; state.query = ""; $("search").value = "";
+      syncChips(); renderAll();
+    };
+  }
+
+  function syncChips(){
+    $("chips").querySelectorAll(".chip").forEach(function(el){
+      el.classList.toggle("on", el.dataset.q === state.quick);
+    });
+  }
+
   function renderAll(){
+    renderToday();
     renderStats();
     renderDueBanner();
     renderBirthdayBanner();
@@ -713,7 +1251,7 @@
   var FIELDS = ["name","company","title","phone","wechat","email","birthday","hometown","school",
     "region","gender","orgType","industry","landline","address",
     "birthdayLunar","level","role","source","referrer","intimacy","stage","annualValue","contract","focus",
-    "lastContact","nextDate","nextAction","hobby","family","style","taboo","dining","tags","note"];
+    "intent","budget","competitor","boss","lastContact","nextDate","nextAction","hobby","family","style","taboo","dining","tags","note"];
 
   function openForm(id){
     state.editingId = id || null;
@@ -1071,6 +1609,19 @@
     $("overlay").addEventListener("click", function(e){
       if(e.target === $("overlay")) closeForm();
     });
+
+    // 随手记
+    $("capSend").addEventListener("click", addNote);
+    $("capInput").addEventListener("keydown", function(e){
+      if(e.key === "Enter" && !e.shiftKey){ e.preventDefault(); addNote(); }
+    });
+
+    // 盘点
+    $("btnReview").addEventListener("click", openReview);
+    $("reviewClose").addEventListener("click", function(){ $("reviewOverlay").classList.remove("open"); });
+    $("reviewOverlay").addEventListener("click", function(e){
+      if(e.target === $("reviewOverlay")) $("reviewOverlay").classList.remove("open");
+    });
     document.addEventListener("keydown", function(e){
       if(e.key === "Escape" && $("overlay").classList.contains("open")) closeForm();
       if(e.key === "Enter" && e.metaKey && $("overlay").classList.contains("open")) saveForm();
@@ -1130,8 +1681,10 @@
 
   // ---------- 启动 ----------
   state.customers = load();
+  state.notes = loadNotes();
   bind();
   renderAll();
+  renderNotes();
   maybeDailyCheck();
 
 })();
